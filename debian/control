@@ -6,6 +6,7 @@ Build-Depends:
  debhelper-compat (= 13),
  cargo,
  rustc,
+ libfontconfig-dev,
  libxkbcommon-dev,
  libwayland-dev,
  libx11-dev,
