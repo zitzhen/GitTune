@@ -1,3 +1,10 @@
+git-tune (1.6.2-3) resolute; urgency=medium
+
+  * Fix offline PPA builds: drop Cargo.toml.orig checksum entries that
+    dpkg-source strips when unpacking the quilt source package.
+
+ -- Oliver Lin <oliver@liuxiaozhen.dev>  Wed, 18 Nov 2026 15:06:39 +0800
+
 git-tune (1.6.2-2) resolute; urgency=medium
 
   * Ship vendored Cargo crates for offline builds in the PPA.
